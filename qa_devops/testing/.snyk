@@ -1,0 +1,5 @@
+# Snyk policy - optional overrides
+# https://docs.snyk.io/features/fixing-and-prioritizing-issues/issue-management/ignore-issues
+version: v1.22.0
+ignore: {}
+patch: {}

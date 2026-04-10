@@ -1,0 +1,10 @@
+services:
+  php-app:
+    build: .
+    ports:
+      - "8080:80" # Expose on port 8080
+    env_file:
+      - .env
+
+networks:
+  default:

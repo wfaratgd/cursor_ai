@@ -1,0 +1,53 @@
+.items-container {
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.items-list {
+    display: flex;
+    flex-wrap: wrap;
+}
+.item {
+    text-align: center;
+    border: 3px solid white;
+    color: black;
+    background-color: whitesmoke;
+    width: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    height: 380px;
+    margin: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.image {
+    width: 130px;
+    height: 200px;
+    margin: 0 auto;
+    margin-bottom: 10px;
+}
+
+.qtyInput {
+    max-width: 50px;
+}
+
+.imageBig {
+    width: 330px;
+    max-height: 550px;
+    margin: 0 auto;
+}
+
+.desc {
+    padding: 0!important;
+    margin: 0!important;
+}
+
+.addToCart {
+    max-width: 240px;
+    margin: 0 auto;
+}
+.center {
+    margin: 0 auto;
+    width: 240px;
+}

@@ -1,0 +1,23 @@
+{
+  "root": true,
+  "env": {
+    "node": true,
+    "es2022": true
+  },
+  "extends": ["airbnb-base"],
+  "parserOptions": {
+    "ecmaVersion": 2022,
+    "sourceType": "module"
+  },
+  "rules": {
+    "no-console": "warn",
+    "import/extensions": ["error", "always", { "js": "never" }]
+  },
+  "ignorePatterns": ["node_modules/", "client/build/", "build/", "coverage*/", "qa-reports/"],
+  "overrides": [
+    {
+      "files": ["**/*.test.js", "**/__tests__/**"],
+      "env": { "jest": true }
+    }
+  ]
+}
